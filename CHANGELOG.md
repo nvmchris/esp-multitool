@@ -5,5 +5,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versioning: [S
 
 ## [Unreleased]
 
+### Fixed
+
+- CI no longer fails on missing pip cache file
+
 ### Added
 - Initial project setup: PlatformIO config, hello firmware, duty-cycle budget tracker with host tests, CI.
