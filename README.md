@@ -1,6 +1,6 @@
 # esp-multitool
 
-DIY ESP32-S3 handheld multitool in the style of the Flipper Zero: Sub-GHz (CC1101), NFC (PN532), IR, WiFi/BLE scanning and BadUSB. The focus is legal, safe use: EU 868 MHz duty-cycle enforcement is built in, and it reads and writes Flipper `.sub` / `.ir` files.
+DIY ESP32-S3 handheld multitool in the style of the Flipper Zero: Sub-GHz (CC1101), NFC (PN532), IR, WiFi/BLE scanning and BadUSB. It has EU 868 MHz duty-cycle enforcement built in and reads and writes Flipper `.sub` / `.ir` files.
 
 ## Hardware target
 
@@ -15,11 +15,5 @@ pio test -e native             # host unit tests
 ```
 
 Format check: `clang-format --dry-run --Werror src/*.cpp lib/*/*.{h,cpp} test/*/*.cpp`
-
-## Legal & safe use
-
-- Only use this on your own devices or with the owner's explicit permission.
-- No jamming, deauthentication, BLE/WiFi DoS or rolling-code attacks; these features are out of scope.
-- Respect local radio rules (EU 868 MHz power and duty-cycle limits) and the law (e.g. DE §202c/303b StGB, AT §126c/§118a StGB).
 
 Owner: nvmchris
